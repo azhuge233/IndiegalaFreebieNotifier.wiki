@@ -100,4 +100,4 @@ Get your Discord channel Webhook URL first.
 |        Name         | Type |   Default   | Description                                                  |
 | :-----------------: | :--: | :---------: | ------------------------------------------------------------ |
 |   EnableHeadless    | bool |   `true`    | Enable/Disable playwright headless mode.                     |
-| TimeOutMilliSecond  | int  | `30000`(ms) | Set playwright browser page timeout second.<br />Useful when Cloudflare raises challenge difficulty. |
+| TimeOutMilliSecond  | int  | `30000`(ms) | Set playwright browser page timeout second. |
