@@ -109,3 +109,13 @@ Get your Discord channel Webhook URL first.
 | :-----------------: | :--: | :---------: | ------------------------------------------------------------ |
 |   EnableAutoClaim    | bool |   `false`    | Enable/Disable auto claim.                     |
 | Cookies | string | Empty as in `""` | Set auto claim cookie.<br /> Must be set when `EnableAutoClaim` is set to `true`. |
+
+### How to get cookie
+
+- Open browser, visit [Indiegala Freebies Page](https://freebies.indiegala.com/) and login
+- Find the `sessionid` cookie
+  - After logging in, in the same indiegala page tab, open browser's developer console.<br />
+    Navigate to `Network` tab, press Ctrl + R to refresh page, then select `freebies.indiegala.com` entry in the request list.<br />
+    In the right side panel, you will find the `Cookie` section in request headers, select `sessionid=xxxxx` part and copy it.
+  - Any cookie checker browser extension can do as well
+- Paste `sessionid=xxxxx` to the corresponding (`Cookies`) field
