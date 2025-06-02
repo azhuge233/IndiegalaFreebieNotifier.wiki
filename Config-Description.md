@@ -103,9 +103,9 @@ Get your Discord channel Webhook URL first.
 | MeowAddress | string | https://api.chuckfang.com | MeoW server address.<br />Do **NOT** add additional slash(`/`) at the end of the string. |
 |  MeowNickname  | string |    Empty as in `""`    | MeoW device nickname.                                           |
 
-## Other
+## Auto Claim
 
 |        Name         | Type |   Default   | Description                                                  |
 | :-----------------: | :--: | :---------: | ------------------------------------------------------------ |
-|   EnableHeadless    | bool |   `true`    | Enable/Disable playwright headless mode.                     |
-| TimeOutMilliSecond  | int  | `30000`(ms) | Set playwright browser page timeout second. |
+|   EnableAutoClaim    | bool |   `false`    | Enable/Disable auto claim.                     |
+| Cookies | string | Empty as in `""` | Set auto claim cookie.<br /> Must be set when `EnableAutoClaim` is set to `true`. |
