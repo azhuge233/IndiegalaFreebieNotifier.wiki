@@ -3,7 +3,7 @@
 |        Name         | Type |   Default   | Description                                                  |
 | :-----------------: | :--: | :---------: | ------------------------------------------------------------ |
 |   EnableAutoClaim    | bool |   `false`    | Enable/Disable auto claim.                     |
-| Cookies | string | `"sessionid=;"` | Set auto claim cookie.<br /> Must be set when `EnableAutoClaim` is set to `true`. |
+| Cookie | string | `"sessionid=;"` | Set auto claim cookie.<br /> Must be set when `EnableAutoClaim` is set to `true`. |
 
 ### How to get cookie
 
