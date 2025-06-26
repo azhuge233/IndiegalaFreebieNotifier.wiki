@@ -23,6 +23,6 @@ A 2captcha account is needed and make sure you have enough credits.
 |        Name         | Type |   Default   | Description                                                  |
 | :-----------------: | :--: | :---------: | ------------------------------------------------------------ |
 |   EnableCookieAutoRefresh    | bool |   `false`    | Enable/Disable cookie auto refresh.                     |
-| TwoCaptchaApiKey | string | Empty as in `""` | 2Captcha API key, can be found on the account dashboard. |
-| Username | string | Empty as in `""` | Indiegala account username. |
-| Password | string | Empty as in `""` | Indiegala account password. |
+| TwoCaptchaApiKey | string | Empty as in `""` | 2Captcha API key, can be found on the account dashboard.<br /> Must be set when `EnableCookieAutoRefresh` is set to `true`. |
+| Username | string | Empty as in `""` | Indiegala account username.<br /> Must be set when `EnableCookieAutoRefresh` is set to `true`. |
+| Password | string | Empty as in `""` | Indiegala account password.<br /> Must be set when `EnableCookieAutoRefresh` is set to `true`. |
