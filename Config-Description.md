@@ -108,7 +108,7 @@ Get your Discord channel Webhook URL first.
 |        Name         | Type |   Default   | Description                                                  |
 | :-----------------: | :--: | :---------: | ------------------------------------------------------------ |
 |   EnableAutoClaim    | bool |   `false`    | Enable/Disable auto claim.                     |
-| Cookies | string | Empty as in `""` | Set auto claim cookie.<br /> Must be set when `EnableAutoClaim` is set to `true`. |
+| Cookies | string | `"sessionid=;"` | Set auto claim cookie.<br /> Must be set when `EnableAutoClaim` is set to `true`. |
 
 ### How to get cookie
 
@@ -119,3 +119,15 @@ Get your Discord channel Webhook URL first.
     In the right side panel, you will find the `Cookie` section in request headers, select `sessionid=xxxxx` part and copy it.
   - Any cookie checker browser extension can do as well
 - Paste `sessionid=xxxxx` to the corresponding (`Cookies`) field
+
+## Cookie Auto Refresh
+
+Auto refresh function uses [2Captcha](https://2captcha.com) to bypass reCAPTCHA on indiegala's login page.<br />
+A 2captcha account is needed and make sure you have enough credits.
+
+|        Name         | Type |   Default   | Description                                                  |
+| :-----------------: | :--: | :---------: | ------------------------------------------------------------ |
+|   EnableCookieAutoRefresh    | bool |   `false`    | Enable/Disable cookie auto refresh.                     |
+| TwoCaptchaApiKey | string | Empty as in `""` | 2Captcha API key, can be found on the account dashboard. |
+| Username | string | Empty as in `""` | Indiegala account username. |
+| Password | string | Empty as in `""` | Indiegala account password. |
