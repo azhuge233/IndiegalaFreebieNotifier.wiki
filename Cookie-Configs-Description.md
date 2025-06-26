@@ -15,6 +15,8 @@
   - Any cookie checker browser extension can do as well
 - Paste `sessionid=xxxxx` to the corresponding (`Cookies`) field
 
+Or use cookie auto refresh as said below.
+
 ## Cookie Auto Refresh
 
 Auto refresh function uses [2Captcha](https://2captcha.com) to bypass reCAPTCHA on indiegala's login page.<br />
